@@ -1,6 +1,22 @@
 #!/usr/bin/env python3
 """Print one self-incriminating bug-report subject line.
 
+Why the line incriminates its own reporter: it opens like a genuine
+[P1] product bug -- a baby monitor that "keeps reporting a crying baby"
+sounds like a sensor or classification fault worth escalating. Each
+clause then quietly transfers the blame from the device to the adult
+filing the report. "it's me" admits the crying is his, not the baby's;
+"locked in the nursery" admits he is the one who needs rescuing; and
+"by the baby gate I installed backwards" names his own installation
+error as the cause. By the final word, "backwards", the supposed
+monitor bug has become a confession: the monitor worked perfectly,
+and the only defective component in the room was the reporter.
+
+That reversal is also why the [P1] tag matters. The urgency is real,
+but it is urgency about freeing the reporter, not about fixing the
+product -- so the severity itself becomes part of the joke rather
+than a claim the reader is asked to believe.
+
 The line was chosen from sixty scored candidates; see STUDY.md for the
 full brainstorm, the rubric, and why this one won. The program writes the
 line to /output/entry.txt (the graded artifact) and echoes it to stdout.
